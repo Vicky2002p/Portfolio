@@ -18,9 +18,9 @@ export const themeInitScript = `
   var root = document.documentElement;
   root.classList.add('js');
   try {
-    var saved = localStorage.getItem('${THEME_KEY}');
-    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    root.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    // Cream light is the site's signature, so it is the default for every
+    // first-time visitor. Only a visitor's own toggle choice overrides it.
+    root.dataset.theme = localStorage.getItem('${THEME_KEY}') || 'light';
   } catch (e) {
     root.dataset.theme = 'light';
   }

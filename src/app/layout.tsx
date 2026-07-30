@@ -22,7 +22,7 @@ const description =
   'Full-stack developer at Mednow — React, TypeScript, Python and SQL. Selected work, experience, and how to reach me.';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://vihvekpatel.vercel.app'),
+  metadataBase: new URL('https://iamvivek.vercel.app'),
   title: {
     default: `${profile.name} — ${profile.role}`,
     template: `%s · ${profile.name}`,
