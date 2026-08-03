@@ -13,7 +13,7 @@ async function copyToClipboard(value: string): Promise<boolean> {
       return true;
     }
   } catch {
-    // Permission denied or unavailable — fall through to the legacy path.
+    // Permission denied or unavailable, so fall through to the legacy path.
   }
 
   try {

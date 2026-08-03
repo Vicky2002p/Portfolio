@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 
 /**
  * Adds an `in` class the first time the element scrolls into view.
- * All the entrance choreography lives in CSS — this only flips the switch.
+ * All the entrance choreography lives in CSS. This only flips the switch.
  */
 export function useReveal<T extends HTMLElement>(threshold = 0.12) {
   const ref = useRef<T>(null);

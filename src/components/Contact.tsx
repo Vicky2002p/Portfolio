@@ -13,7 +13,7 @@ export default function Contact() {
       </Reveal>
 
       <Reveal>
-        {/* The address rolls up to "say hello" on hover — the site's one flourish. */}
+        {/* The address rolls up to "say hello" on hover, the site's one flourish. */}
         <a className="mail" href={`mailto:${profile.email}`}>
           <span className="mail__stack">
             <span data-email-text>{profile.email}</span>

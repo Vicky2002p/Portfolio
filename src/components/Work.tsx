@@ -115,7 +115,7 @@ export default function Work() {
           ))}
         </div>
 
-        {/* Sticky screenshot panel — desktop only; rows carry thumbnails otherwise. */}
+        {/* Sticky screenshot panel, desktop only. Rows carry thumbnails otherwise. */}
         <aside className="work__media" aria-hidden="true">
           <div className="work__frame">
             {featuredWork.map((item, i) => (

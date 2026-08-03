@@ -28,7 +28,7 @@ export const themeInitScript = `
 `;
 
 /**
- * The <html data-theme> attribute is the source of truth — the head script
+ * The <html data-theme> attribute is the source of truth. The head script
  * sets it before React ever runs. Subscribing to it keeps the button label
  * in sync without duplicating the value into component state.
  */
@@ -59,7 +59,7 @@ export default function ThemeToggle() {
     try {
       localStorage.setItem(THEME_KEY, next);
     } catch {
-      // Private browsing — the choice just won't persist.
+      // Private browsing, so the choice just won't persist.
     }
   };
 

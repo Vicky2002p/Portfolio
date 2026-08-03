@@ -4,7 +4,7 @@ import { profile } from '@/data/profile';
 // The card people see when the site is shared on LinkedIn, Slack, iMessage.
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
-export const alt = `${profile.name} — ${profile.role}`;
+export const alt = `${profile.name}, ${profile.role}`;
 
 const CREAM = '#F7F2E4';
 const INK = '#101E23';

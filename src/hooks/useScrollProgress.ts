@@ -15,7 +15,7 @@ export interface ScrollState {
  * Coarse scroll state for UI that only changes a few times per page
  * (nav background, back-to-top, chapter tint).
  *
- * Per-frame work — the feather — reads window.scrollY inside its own
+ * Per-frame work (the feather) reads window.scrollY inside its own
  * rAF loop instead, so it never triggers a React render.
  */
 export function useScrollProgress(): ScrollState {

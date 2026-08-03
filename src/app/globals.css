@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 /* ============================================================
-   DESIGN SYSTEM — three colors, two themes.
+   DESIGN SYSTEM: three colors, two themes.
    Everything on the site is cream, ink, or the peacock accent.
    Dark mode reuses the same three: cream and ink swap jobs and
    the accent moves to its brighter (baby blue) stop.
@@ -87,7 +87,7 @@
     margin-right: var(--gutter);
   }
 
-  /* Underlined text link — the site's only button-like affordance. */
+  /* Underlined text link, the site's only button-like affordance. */
   .cta {
     color: var(--fg);
     font-weight: 700;
@@ -822,7 +822,7 @@
 }
 
 /* ============================================================
-   MOTION SAFETY — everything above degrades to a static page.
+   MOTION SAFETY: everything above degrades to a static page.
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
   html {

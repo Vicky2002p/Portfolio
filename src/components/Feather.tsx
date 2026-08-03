@@ -11,11 +11,11 @@ import { useEffect, useRef } from 'react';
  * feather never sits behind the headline or the contact details.
  */
 const KEYFRAMES: ReadonlyArray<readonly [number, number, number, number]> = [
-  [0.0, 0.85, 0.44, 0.82], // hero — high right
-  [0.2, 0.9, 0.34, 0.5], // work — tucked into the corner
-  [0.44, 0.1, 0.72, 0.58], // about — low left
-  [0.68, 0.88, 0.5, 0.5], // experience — right again
-  [1.0, 0.84, 0.3, 0.62], // contact — upper right, clear of the email
+  [0.0, 0.85, 0.44, 0.82], // hero: high right
+  [0.2, 0.9, 0.34, 0.5], // work: tucked into the corner
+  [0.44, 0.1, 0.72, 0.58], // about: low left
+  [0.68, 0.88, 0.5, 0.5], // experience: right again
+  [1.0, 0.84, 0.3, 0.62], // contact: upper right, clear of the email
 ];
 
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -39,7 +39,7 @@ function frameAt(p: number): [number, number, number] {
 }
 
 /**
- * The peacock feather that travels and spins with the scroll —
+ * The peacock feather that travels and spins with the scroll,
  * the site's one piece of theatre. Runs entirely on transforms in a
  * rAF loop, so it never re-renders React or touches layout.
  */

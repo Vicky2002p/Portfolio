@@ -13,11 +13,11 @@ export const profile = {
   headlineAccentWord: 'useful',
 
   lead:
-    'React on the front, Python and SQL underneath. Shipping production systems at a pharmacy-tech company — and side projects that actually get finished.',
+    'React on the front, Python and SQL underneath. I ship production systems at a pharmacy-tech company, plus side projects that actually get finished.',
 
   about: [
-    "I'm Vihvek. I write software for a living — and occasionally, software that works on the first try. At Mednow, my first real job, I learned the difference between code that runs on my laptop and code that survives thousands of pharmacy customers. They are not the same thing. Nobody mentions this in school.",
-    'I like owning the whole problem — schema, API, interface, deploy. When something breaks at 4pm on a Friday, I\'m the one who actually enjoys finding out why. My friends describe this trait as "concerning." My manager describes it as "useful."',
+    "I'm Vihvek. I write software for a living, and occasionally software that works on the first try. At Mednow, my first real job, I learned the difference between code that runs on my laptop and code that survives thousands of pharmacy customers. They are not the same thing. Nobody mentions this in school.",
+    'I like owning the whole problem: schema, API, interface, deploy. When something breaks at 4pm on a Friday, I\'m the one who actually enjoys finding out why. My friends describe this trait as "concerning." My manager describes it as "useful."',
   ],
 
   invite:
@@ -28,7 +28,7 @@ export const profile = {
 
 export const facts: Fact[] = [
   { label: 'Currently', value: 'Building production features at Mednow' },
-  { label: 'Learning', value: 'Whatever the next problem demands — lately: real-time systems' },
+  { label: 'Learning', value: 'Whatever the next problem demands. Lately, real-time systems' },
   { label: 'Also', value: 'Fixing bugs I wrote six months ago with complete confidence' },
 ];
 

@@ -12,9 +12,9 @@ export const featuredTitles = [
   'Music Emotion Detection Platform',
 ];
 
-/** Shorter labels for the work index — the JSON titles are wordy in display type. */
+/** Shorter labels for the work index. The JSON titles are wordy in display type. */
 const displayTitles: Record<string, string> = {
-  'Vita - Todo List': 'Vita — Todo List',
+  'Vita - Todo List': 'Vita Todo List',
   'Emergency Room Triaging Simulation': 'ER Triaging Simulation',
   'Music Emotion Detection Platform': 'Music Emotion Detection',
 };
